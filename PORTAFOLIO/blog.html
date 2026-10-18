@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Periodístico | Rubén Ruiz</title>
+    <link href="estilos.css" rel="stylesheet" type="text/css">
+    <style>
+        .blog-container { max-width: 900px; margin: 50px auto; padding: 0 20px; }
+        .post-card {
+            background: var(--bg-card);
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 30px;
+            display: grid;
+            grid-template-columns: 280px 1fr;
+        }
+        .post-thumb { 
+            background: #2A2A2A; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            color: var(--text-muted); 
+            overflow: hidden;
+        }
+        .post-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .post-content { padding: 25px; }
+        .post-tag { color: var(--accent); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">RUBÉN RUIZ <span>| MULTIMEDIA</span></a>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="sobre-mi.html">Sobre Mí</a>
+            <a href="portafolio-todos.html">Portafolio</a>
+            <a href="blog.html" class="active">Blog Periodístico</a>
+            <a href="contacto.html" class="btn-primary" style="padding: 6px 16px;">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="blog-container">
+        <h1 style="font-family:'Montserrat'; font-size:2.5rem; text-align:center; margin-bottom:40px;">Bitácora  Periodismo</h1>
+
+        <!-- Artículo 1: Reportaje -->
+        <div class="post-card">
+            <div class="post-thumb">
+                <img src="imagenes/ai.png" alt="El Impacto de la IA en la Creación Multimedia">
+            </div>
+            <div class="post-content">
+                <div class="post-tag">Reportaje de Análisis</div>
+                <h3 style="font-family:'Montserrat'; margin-bottom:10px;">El Impacto de la IA en la Creación Multimedia</h3>
+                <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:15px;">Un análisis profundo con datos y fuentes técnicas sobre cómo las tecnologías avanzadas transforman el flujo de trabajo en la edición audiovisual.</p>
+                <a href="#" style="color:var(--text-main); font-weight:700; text-decoration:none;">Leer artículo &rarr;</a>
+            </div>
+        </div>
+
+        <!-- Artículo 2: Crónica -->
+        <div class="post-card">
+            <div class="post-thumb">
+                <img src="imagenes/logo.png" alt="Detrás de Cámara: Encuentro Poético">
+            </div>
+            <div class="post-content">
+                <div class="post-tag">Crónica Multimedia</div>
+                <h3>Detrás de Cámara: Registro de un Encuentro Poético</h3>
+                <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:15px;">Una narrativa usando la técnica de doble pirámide sobre la cobertura del Primer Encuentro Internacional de Poetas y Escritores.</p>
+                <a href="#" style="color:var(--text-main); font-weight:700; text-decoration:none;">Leer artículo &rarr;</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Rubén Daniel Ruiz Cortez. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
