@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Rubén Ruiz</title>
+    <link href="estilos.css" rel="stylesheet" type="text/css">
+    <!-- Librería de íconos vectoriales Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        .contact-container {
+            max-width: 950px;
+            margin: 60px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 50px;
+        }
+
+        .contact-info h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            color: var(--text-muted);
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .email-direct {
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .email-direct i {
+            color: var(--accent);
+        }
+
+        /* Sección y Cuadrícula de Redes Sociales */
+        .social-section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            color: var(--text-main);
+        }
+
+        .social-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .social-card {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: var(--bg-card);
+            padding: 12px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            border: 1px solid #2A2A2A;
+            transition: all 0.3s ease;
+        }
+
+        .social-card i {
+            font-size: 1.4rem;
+            color: var(--accent);
+            transition: transform 0.3s ease;
+        }
+
+        .social-card:hover {
+            border-color: var(--accent);
+            transform: translateX(5px);
+            background: #252525;
+        }
+
+        .social-card:hover i {
+            transform: scale(1.15);
+        }
+
+        /* Estilos del Formulario */
+        form {
+            background: var(--bg-card);
+            padding: 35px;
+            border-radius: 12px;
+            border: 1px solid #2A2A2A;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            background: #2A2A2A;
+            border: 1px solid #333;
+            border-radius: 6px;
+            color: var(--text-main);
+            font-family: inherit;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: var(--accent);
+            outline: none;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 14px;
+            background: var(--accent);
+            border: none;
+            border-radius: 6px;
+            color: #000;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover {
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">RUBÉN RUIZ <span>| MULTIMEDIA</span></a>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="sobre-mi.html">Sobre Mí</a>
+            <a href="portafolio-diseno.html">Portafolio</a>
+            <a href="blog.html">Blog Periodístico</a>
+            <a href="contacto.html" class="btn-primary" style="padding: 6px 16px;">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <h1>Contacto</h1>
+            <p>¿Tienes un proyecto en mente o quieres colaborar? Escríbeme a través del formulario o conéctate en mis redes profesionales.</p>
+            
+            <div class="email-direct">
+                <i class="fa-solid fa-envelope"></i>
+                <span>rubenruis@gmail.com</span>
+            </div>
+
+            <h3 class="social-section-title">Redes Profesionales & Ecosistema</h3>
+            
+            <div class="social-links">
+                <a href="https://linkedin.com" target="_blank" class="social-card">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                
+                <a href="https://behance.net" target="_blank" class="social-card">
+                    <i class="fa-brands fa-square-behance"></i>
+                    <span>Behance</span>
+                </a>
+
+                <a href="https://github.com" target="_blank" class="social-card">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+
+                <a href="https://instagram.com" target="_blank" class="social-card">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+
+                <a href="https://wa.me/50300000000" target="_blank" class="social-card">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>WhatsApp Profesional</span>
+                </a>
+            </div>
+        </div>
+
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="nombre">Nombre Completo</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo Electrónico</label>
+                <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+            </div>
+
+            <div class="form-group">
+                <label for="tipo">Tipo de proyecto</label>
+                <select id="tipo" name="tipo">
+                    <option>Diseño Gráfico / Branding</option>
+                    <option>Producción Audiovisual</option>
+                    <option>Fotografía Profesional</option>
+                    <option>Diseño UI/UX</option>
+                    <option>Otro</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Detalles de tu propuesta o consulta..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar Mensaje</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Rubén Daniel Ruiz Cortez. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

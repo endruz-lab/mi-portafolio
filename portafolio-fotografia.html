@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotografía | Rubén Ruiz</title>
+    <link href="estilos.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .portfolio-header {
+            text-align: center;
+            padding: 60px 20px 30px;
+        }
+
+        .portfolio-header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .portfolio-header p {
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Estilos de los botones de filtro idénticos a tus otras páginas */
+        .filter-buttons {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .filter-btn {
+            background: var(--bg-card);
+            border: 1px solid #333;
+            color: var(--text-main);
+            padding: 10px 22px;
+            margin: 0 4px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--accent);
+            color: #000;
+            border-color: var(--accent);
+        }
+
+        /* Rejilla de proyectos fotográficos */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            padding: 20px 10% 80px;
+        }
+
+        .gallery-card {
+            background: var(--bg-card);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #2A2A2A;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .gallery-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        /* Contenedor de la imagen del proyecto */
+        .card-img-box {
+            width: 100%;
+            height: 260px;
+            background: #2A2A2A;
+            overflow: hidden;
+        }
+
+        .card-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Mantiene la proporción sin deformar */
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-card:hover .card-img-box img {
+            transform: scale(1.05); /* Efecto de zoom suave al pasar el cursor */
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-tag {
+            color: var(--accent);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .card-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+        }
+
+        .card-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">RUBÉN RUIZ <span>| MULTIMEDIA</span></a>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="sobre-mi.html">Sobre Mí</a>
+            <a href="portafolio-todos.html" class="active">Portafolio</a>
+            <a href="blog.html">Blog Periodístico</a>
+            <a href="contacto.html" class="btn-primary" style="padding: 6px 16px;">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="portfolio-header">
+        <h1>Proyectos de Fotografía</h1>
+        <p>Galería de proyectos enfocados en la composición visual, el control de la luz y la narrativa de retratos al natural.</p>
+    </section>
+
+    <!-- Botones de filtro agregados para mantener coherencia con las demás vistas -->
+    <div class="filter-buttons">
+        <a href="portafolio-todos.html" class="filter-btn">Todos</a>
+        <a href="portafolio-diseno.html" class="filter-btn">Diseño Gráfico</a>
+        <a href="portafolio-fotografia.html" class="filter-btn active">Fotografía</a>
+        <a href="portafolio-audiovisual.html" class="filter-btn">Audiovisual</a>
+        <a href="portafolio-uiux.html" class="filter-btn">UI/UX</a>
+    </div>
+
+    <main class="gallery-grid">
+
+        <!-- TARJETA DEL PROYECTO: BELLEZA SIN FILTRO -->
+        <article class="gallery-card">
+            <div class="card-img-box">
+                <!-- IMAGEN: logo belleza sin filtro 2 -->
+                <img src="imagenes/logo belleza sin filtro 2.jpg" alt="Logo e Identidad de Belleza Sin Filtro">
+            </div>
+            <div class="card-content">
+                <span class="card-tag">Fotografía de Retrato</span>
+                <h2 class="card-title">Belleza Sin Filtro</h2>
+                <p class="card-desc">Concepto fotográfico y galería centrada en celebrar la fotografía de retrato al natural sin retoque digital invasivo.</p>
+            </div>
+        </article>
+
+        <!-- TARJETA DE MUESTRA 2 -->
+        <article class="gallery-card">
+            <div class="card-img-box">
+                <img src="imagenes/poetas.jpeg" alt="Muestra Fotográfica">
+            </div>
+            <div class="card-content">
+                <span class="card-tag">Fotografía Documental</span>
+                <h2 class="card-title">Encuentros & Historias</h2>
+                <p class="card-desc">Serie fotográfica de cobertura de eventos y narrativa visual en entornos de campo.</p>
+            </div>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Rubén Daniel Ruiz Cortez. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
