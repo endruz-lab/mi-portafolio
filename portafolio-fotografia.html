@@ -58,15 +58,22 @@
             padding: 20px 10% 80px;
         }
 
+        .card-link {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+
         .gallery-card {
             background: var(--bg-card);
             border-radius: 12px;
             overflow: hidden;
             border: 1px solid #2A2A2A;
+            height: 100%;
             transition: transform 0.3s ease, border-color 0.3s ease;
         }
 
-        .gallery-card:hover {
+        .card-link:hover .gallery-card {
             transform: translateY(-5px);
             border-color: var(--accent);
         }
@@ -87,7 +94,7 @@
             transition: transform 0.5s ease;
         }
 
-        .gallery-card:hover .card-img-box img {
+        .card-link:hover .card-img-box img {
             transform: scale(1.05); /* Efecto de zoom suave al pasar el cursor */
         }
 
@@ -115,6 +122,16 @@
             color: var(--text-muted);
             font-size: 0.95rem;
             line-height: 1.5;
+            margin-bottom: 14px;
+        }
+
+        .card-cta {
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
         }
     </style>
 </head>
@@ -147,30 +164,35 @@
 
     <main class="gallery-grid">
 
-        <!-- TARJETA DEL PROYECTO: BELLEZA SIN FILTRO -->
-        <article class="gallery-card">
-            <div class="card-img-box">
-                <!-- IMAGEN: logo belleza sin filtro 2 -->
-                <img src="imagenes/logo belleza sin filtro 2.jpg" alt="Logo e Identidad de Belleza Sin Filtro">
-            </div>
-            <div class="card-content">
-                <span class="card-tag">Fotografía de Retrato</span>
-                <h2 class="card-title">Belleza Sin Filtro</h2>
-                <p class="card-desc">Concepto fotográfico y galería centrada en celebrar la fotografía de retrato al natural sin retoque digital invasivo.</p>
-            </div>
-        </article>
+        <!-- TARJETA DEL PROYECTO: BELLEZA SIN FILTRO (INSTAGRAM) -->
+        <a href="https://www.instagram.com/bellezasinfiltrosv/" target="_blank" rel="noopener noreferrer" class="card-link">
+            <article class="gallery-card">
+                <div class="card-img-box">
+                    <img src="imagenes/logo belleza sin filtro 2.jpg" alt="Logo e Identidad de Belleza Sin Filtro">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Fotografía de Retrato</span>
+                    <h2 class="card-title">Belleza Sin Filtro</h2>
+                    <p class="card-desc">Concepto fotográfico y galería centrada en celebrar la fotografía de retrato al natural sin retoque digital invasivo.</p>
+                    <span class="card-cta"><i class="fa-brands fa-instagram"></i> Ver en Instagram &rarr;</span>
+                </div>
+            </article>
+        </a>
 
-        <!-- TARJETA DE MUESTRA 2 -->
-        <article class="gallery-card">
-            <div class="card-img-box">
-                <img src="imagenes/poetas.jpeg" alt="Muestra Fotográfica">
-            </div>
-            <div class="card-content">
-                <span class="card-tag">Fotografía Documental</span>
-                <h2 class="card-title">Encuentros & Historias</h2>
-                <p class="card-desc">Serie fotográfica de cobertura de eventos y narrativa visual en entornos de campo.</p>
-            </div>
-        </article>
+        <!-- TARJETA DE MUESTRA 2: FOTOGRAFÍA DOCUMENTAL (FACEBOOK) -->
+        <a href="https://www.facebook.com/profile.php?id=61594906014674&locale=es_LA" target="_blank" rel="noopener noreferrer" class="card-link">
+            <article class="gallery-card">
+                <div class="card-img-box">
+                    <img src="imagenes/poetas.jpeg" alt="Muestra Fotográfica">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">Fotografía Documental</span>
+                    <h2 class="card-title">Encuentros &amp; Historias</h2>
+                    <p class="card-desc">Serie fotográfica de cobertura de eventos y narrativa visual en entornos de campo.</p>
+                    <span class="card-cta"><i class="fa-brands fa-facebook"></i> Ver en Facebook &rarr;</span>
+                </div>
+            </article>
+        </a>
 
     </main>
 
